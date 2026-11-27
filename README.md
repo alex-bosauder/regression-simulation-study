@@ -1,6 +1,6 @@
 # Regression Simulation Study
 
-A small simulation project I did alongside my BSc in Financial Mathematics at the University of Surrey, after the Linear Statistical Models module. It is not coursework. I used AI to write and debug the code. When I ran it, I was able to verify its results against known values.
+A small simulation project I did alongside my BSc in Financial Mathematics at the University of Surrey, after the Linear Statistical Models module. It is not coursework. I used AI to help write and debug the code, and I checked the results against known values.
 
 My goal was to see in practice what goes wrong with ordinary least squares when predictors are correlated and the noise is not constant, and whether ridge and lasso help. The data are simulated: 500 observations, 11 predictors with correlation 0.7^|i-j|, only three of them with non-zero coefficients, and noise whose size depends on the first predictor.
 
@@ -11,10 +11,10 @@ My goal was to see in practice what goes wrong with ordinary least squares when 
 
 ## Running it
 ```
-pip install numpy scipy scikit-learn matplotlib
+pip install -r requirements.txt
 python regression_study.py
 ```
-It writes `results.json` and one figure. The random seed is fixed.
+It writes `results.json` and the figure. The random seed is fixed.
 
 ## Limits
-Simulated data only.
+Simulated data only, and one form of non-constant variance. A version of the Breusch-Pagan test that includes squared predictors (White's test) should catch it, which I would like to check next.
