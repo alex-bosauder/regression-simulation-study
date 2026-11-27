@@ -2,7 +2,7 @@
 
 A small simulation project I did alongside my BSc in Financial Mathematics at the University of Surrey, after the Linear Statistical Models module. It is not coursework. I used AI as a helper, and not an author of the code. I ran it myself, checked the output against known results and went through it line by line.
 
-I wanted to see in practice what goes wrong with ordinary least squares when predictors are correlated and the noise is not constant, and whether ridge and lasso help. The data are simulated: 500 observations, 11 predictors with correlation 0.7^|i-j|, only three of them with non-zero coefficients, and noise whose size depends on the first predictor.
+My goal was to see in practice what goes wrong with ordinary least squares when predictors are correlated and the noise is not constant, and whether ridge and lasso help. The data are simulated: 500 observations, 11 predictors with correlation 0.7^|i-j|, only three of them with non-zero coefficients, and noise whose size depends on the first predictor.
 
 ## What I looked at
 - **Standard errors.** OLS with classical and HC3 robust standard errors. Over 300 replications, the 95% confidence interval for the first coefficient covered the true value about 88% of the time with classical errors and about 95% with HC3.
